@@ -499,5 +499,14 @@ const ALERTS = [
     title: 'Kamino unveils "Omni" tokenized-portfolio platform at Solana Breakpoint; new app and trade-routing engine go live',
     summary: 'At Solana Breakpoint (Nov 16, 2026) Kamino announced Omni, an institutional platform for managers to build tokenized, NAV-priced portfolios (leveraged S&P 500, Mag-7, dollar-yield, commodity baskets) usable as collateral across onchain lending — though pilots aren\'t expected until Q1 2027. It also shipped a redesigned Kamino app and a new "Kamino ONE" trade-routing engine the same day. This continues the institutional/RWA build-out already flagged for your Kamino position; no action is needed since Omni isn\'t live yet.',
     sourceUrl: 'https://solanacompass.com/news/kamino-unveils-omni-a-platform-for-tokenized-onchain-portfolios-with-pilots-targeted-for-q1-2027'
+  },
+  {
+    date: '2026-11-19',
+    platform: 'Lido',
+    severity: 'info',
+    actionRequired: false,
+    title: 'Lido DAO votes on launching "Lido Lend", a new Morpho Blue-based lending market',
+    summary: 'Lido contributors proposed Lido Lend, a lending protocol forked from Morpho Blue aimed at stETH-looping borrowers and conservative lenders, with Onchain Vote #207 (bundled with Curated Module v2 upgrades) running Nov 18-19, 2026 and a related Snapshot vote on staking-committee powers open through roughly Nov 23. This is a new, governance-controlled product alongside your existing stETH position rather than a change to it — no action is needed, but it is a notable expansion of what the Lido DAO now operates.',
+    sourceUrl: 'https://cryptobriefing.com/lido-lend-morpho-blue-fork-q4/'
   }
 ];
