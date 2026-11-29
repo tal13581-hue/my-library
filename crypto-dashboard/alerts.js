@@ -508,5 +508,23 @@ const ALERTS = [
     title: 'Lido DAO votes on launching "Lido Lend", a new Morpho Blue-based lending market',
     summary: 'Lido contributors proposed Lido Lend, a lending protocol forked from Morpho Blue aimed at stETH-looping borrowers and conservative lenders, with Onchain Vote #207 (bundled with Curated Module v2 upgrades) running Nov 18-19, 2026 and a related Snapshot vote on staking-committee powers open through roughly Nov 23. This is a new, governance-controlled product alongside your existing stETH position rather than a change to it — no action is needed, but it is a notable expansion of what the Lido DAO now operates.',
     sourceUrl: 'https://cryptobriefing.com/lido-lend-morpho-blue-fork-q4/'
+  },
+  {
+    date: '2026-11-29',
+    platform: '40acres.finance',
+    severity: 'warning',
+    actionRequired: false,
+    title: '40acres TVL rebounds to roughly $22-23M after near-total liquidity collapse, still well below October peak',
+    summary: 'Following the Nov 2 liquidity crisis already flagged (zero withdrawable cash, TVL cratered to ~$2.4M), DefiLlama now shows 40acres TVL recovered to roughly $22-23M as of late November 2026 — still under half of the $58M October all-time high. This meaningfully reduces the near-term counterparty risk to your veNFT-backed loan, but liquidity is still far from fully restored, so keep watching before assuming the crisis is over.',
+    sourceUrl: 'https://defillama.com/protocol/40-acres'
+  },
+  {
+    date: '2026-11-29',
+    platform: 'GMX',
+    severity: 'info',
+    actionRequired: false,
+    title: 'GMX Dollar Vault (GLV) now usable as collateral on Morpho to borrow USDG',
+    summary: 'As of mid-November 2026, GMX enabled its USDG Dollar Vault (GLV) to be deposited as collateral on a Gauntlet-curated Morpho market, letting holders borrow USDG against it, with loop strategies advertised around 28% yield at 2x leverage. This adds a new, optional leverage/borrowing avenue on top of your existing GM/GLV liquidity position rather than changing it — no action needed, but looping adds liquidation risk if you choose to use it.',
+    sourceUrl: 'https://coinfomania.com/gmx-amplifies-new-opportunity-for-dollar-vault-lpers-borrow/'
   }
 ];
