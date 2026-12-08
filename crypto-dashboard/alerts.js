@@ -535,5 +535,14 @@ const ALERTS = [
     title: 'GMX TVL falls roughly 18-20% over the past month',
     summary: "GMX's total value locked dropped from about $232-239M at the end of October to roughly $194-197M by late November 2026 per DeFiLlama, coinciding with a broader BTC/ETH price decline and GMX's share of perp trading volume reportedly falling from ~90% to ~40% after Nov 10. Thinner TVL means less liquidity cushioning your GM/GLV position, which can mean worse price impact and slippage even without any specific protocol incident — no action needed, but worth watching if the decline continues.",
     sourceUrl: 'https://defillama.com/protocol/gmx'
+  },
+  {
+    date: '2026-12-03',
+    platform: 'Lido',
+    severity: 'info',
+    actionRequired: false,
+    title: 'Lido Lend launches on Ethereum mainnet with ETH/wstETH market',
+    summary: 'Following up on the Lido Lend governance vote (#207) already flagged this month, the Morpho Blue-based lending market officially launched Dec 3, 2026 with its first market letting borrowers draw ETH against wstETH collateral, verified by independent Guardian Security Council operators; a USD market is planned but not yet live. This is a new, optional lending product built on top of your stETH/wstETH position rather than a change to it — no action is needed.',
+    sourceUrl: 'https://theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643'
   }
 ];
