@@ -544,5 +544,14 @@ const ALERTS = [
     title: 'Lido Lend launches on Ethereum mainnet with ETH/wstETH market',
     summary: 'Following up on the Lido Lend governance vote (#207) already flagged this month, the Morpho Blue-based lending market officially launched Dec 3, 2026 with its first market letting borrowers draw ETH against wstETH collateral, verified by independent Guardian Security Council operators; a USD market is planned but not yet live. This is a new, optional lending product built on top of your stETH/wstETH position rather than a change to it — no action is needed.',
     sourceUrl: 'https://theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643'
+  },
+  {
+    date: '2026-12-08',
+    platform: 'Sanctum',
+    severity: 'warning',
+    actionRequired: false,
+    title: 'Sanctum TVL falls roughly 18-24% amid broader market decline',
+    summary: "Sanctum's Solana TVL dropped from its Q3 record of roughly $2.0-2.2B (18.62M SOL) to about $1.4-1.7B by late November 2026, per DeFiLlama snapshots showing 30-day declines in the 18-24% range. This tracks the same broader BTC/ETH price decline already flagged for GMX rather than a Sanctum-specific incident, but thinner TVL means less liquidity cushioning your position — no action needed, but worth watching if the decline continues.",
+    sourceUrl: 'https://defillama.com/protocol/sanctum'
   }
 ];
