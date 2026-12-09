@@ -553,5 +553,14 @@ const ALERTS = [
     title: 'Sanctum TVL falls roughly 18-24% amid broader market decline',
     summary: "Sanctum's Solana TVL dropped from its Q3 record of roughly $2.0-2.2B (18.62M SOL) to about $1.4-1.7B by late November 2026, per DeFiLlama snapshots showing 30-day declines in the 18-24% range. This tracks the same broader BTC/ETH price decline already flagged for GMX rather than a Sanctum-specific incident, but thinner TVL means less liquidity cushioning your position — no action needed, but worth watching if the decline continues.",
     sourceUrl: 'https://defillama.com/protocol/sanctum'
+  },
+  {
+    date: '2026-12-09',
+    platform: 'Kamino',
+    severity: 'info',
+    actionRequired: false,
+    title: 'Kamino absorbs its second-largest liquidation day with $0 bad debt during Dec 4 market sell-off',
+    summary: "During the Dec 4, 2026 crypto sell-off, risk manager Allez Labs reported over 180 liquidators repaid $13.3M of debt across roughly 7,000 positions on Kamino — the protocol's second-largest day of liquidations on record — while bad debt stayed at $0 and net stablecoin withdrawals stayed under 5% of deposits. This is a positive resilience signal for your lending/vault position: the protocol's risk engine held up under real stress rather than a sign of trouble, so no action is needed.",
+    sourceUrl: 'https://solanacompass.com/news/kamino-took-0-in-bad-debt-as-liquidators-repaid-133m-on-dec-4-allez-labs-says'
   }
 ];
